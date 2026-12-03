@@ -4,31 +4,31 @@
 class Cloudslash < Formula
   desc "CloudSlash Horizon — local-first infrastructure graph, cloud waste & S.A.U. remediation engine"
   homepage "https://cloudslash.dev"
-  version "2.3.0"
+  version "2.3.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_intel do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.0/cloudslash_Darwin_x86_64.tar.gz"
-      sha256 "c1c96ad3f8e1b915f182fb50d00bcc1a9a376215148cfbcb4fdd64554af74d2b"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.1/cloudslash_Darwin_x86_64.tar.gz"
+      sha256 "cd14c5563029e8b02a42196b995c08ce1ddb6d53303391812633ee7af826736e"
     end
     on_arm do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.0/cloudslash_Darwin_arm64.tar.gz"
-      sha256 "1f3dbcc53fe9959ea3c799b3be97a383056d53b29cee12fcd52dc6d3928ea124"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.1/cloudslash_Darwin_arm64.tar.gz"
+      sha256 "2a3589dcce42e1d989707b9e02f3f539615cc505cd7678f70e50f4d3f352a3d8"
     end
   end
 
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.0/cloudslash_Linux_x86_64.tar.gz"
-        sha256 "50d331184619f12b64f96e1e14c58e41f31e934e55ae308e524bb88c3cda820d"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.1/cloudslash_Linux_x86_64.tar.gz"
+        sha256 "2434dcaf64d8d23fdc0a29f4a08c6cf52acf733ca7619f249668dbad25d82678"
       end
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.0/cloudslash_Linux_arm64.tar.gz"
-        sha256 "27e4aa3af7cb01170de4f02cb1b22ea63ff241e9bedd8f370c594068db72a20f"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.1/cloudslash_Linux_arm64.tar.gz"
+        sha256 "eef6e3cb8867e3fa901cbcb913c207629f004f110608ff8a478b77736775e9ce"
       end
     end
   end
