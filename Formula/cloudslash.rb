@@ -4,31 +4,31 @@
 class Cloudslash < Formula
   desc "CloudSlash Horizon — local-first infrastructure graph, cloud waste & S.A.U. remediation engine"
   homepage "https://cloudslash.dev"
-  version "2.3.4"
+  version "2.3.5"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_intel do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.4/cloudslash_Darwin_x86_64.tar.gz"
-      sha256 "46a0c5d8966c6c741636197c58656b08a55aa56cbbb4db848fed8f01878497ae"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.5/cloudslash_Darwin_x86_64.tar.gz"
+      sha256 "b3ea4d85cb92175ceb7a34e33e3871a9491370ea13af8e0477c8a2ed61bdf39b"
     end
     on_arm do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.4/cloudslash_Darwin_arm64.tar.gz"
-      sha256 "f714b81ceda6b46142a1e02d100f91a3813295d02dcb28c11269f0fe33ce9f8b"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.5/cloudslash_Darwin_arm64.tar.gz"
+      sha256 "8f639822b57fd43d52f3d8926d9ed694afbe0c2d28e927b7ac2152410970e545"
     end
   end
 
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.4/cloudslash_Linux_x86_64.tar.gz"
-        sha256 "54aba15f3984a23544b66d77cfd5fafc00c7f74461ddf6b76e1fc9818aa749ae"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.5/cloudslash_Linux_x86_64.tar.gz"
+        sha256 "0cc80259a57446627bc2b80fa6bd8ff28772cfe6721d254e98594d3532661851"
       end
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.4/cloudslash_Linux_arm64.tar.gz"
-        sha256 "004caff5b5f40cd841d340c26c78a83e291012396b3404e510816d98589e1d51"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.5/cloudslash_Linux_arm64.tar.gz"
+        sha256 "ed94362375054b476280983c56c0fb7f2522a9edb15f146e56137d0c76c98e76"
       end
     end
   end
