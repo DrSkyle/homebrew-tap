@@ -4,31 +4,31 @@
 class Cloudslash < Formula
   desc "CloudSlash Horizon — local-first infrastructure graph, cloud waste & S.A.U. remediation engine"
   homepage "https://cloudslash.dev"
-  version "2.3.11"
+  version "2.3.12"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_intel do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.11/cloudslash_Darwin_x86_64.tar.gz"
-      sha256 "88f570a0855f2dec826fd18eff501e2d27b75806762b261a05b2ac8c72f47016"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Darwin_x86_64.tar.gz"
+      sha256 "255665275ba6c6ba33e7c42ebdd5a73d9a5def8ae2c27b0c0f5837c6064eef35"
     end
     on_arm do
-      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.11/cloudslash_Darwin_arm64.tar.gz"
-      sha256 "5fe51774b1d6bd41d32645ed75aeeea748b3213353682de7082d20527373dc93"
+      url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Darwin_arm64.tar.gz"
+      sha256 "3ad0d062fec7f17a7be1648ef028397d3be98223130bc39fceacfcc381f3dedd"
     end
   end
 
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.11/cloudslash_Linux_x86_64.tar.gz"
-        sha256 "7c34b0d055710f3a463bcd1ca62a236d4f8b386740dfe07e8c11775f283ab11a"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Linux_x86_64.tar.gz"
+        sha256 "af3164bc657d50ba9214bed0453cbde0f29ca74e32822cc6116c88b3e07cea1e"
       end
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.11/cloudslash_Linux_arm64.tar.gz"
-        sha256 "8ea1405ad42e3e2daca201c2129698319bb0aed97b171fd442ceaa6a917336a6"
+        url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Linux_arm64.tar.gz"
+        sha256 "9962682acae3e057b6541f05682b5b36a2e8c7ae9500fa5bcb19ee6ec0b72502"
       end
     end
   end
