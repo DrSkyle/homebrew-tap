@@ -10,11 +10,11 @@ class Cloudslash < Formula
   on_macos do
     on_intel do
       url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Darwin_x86_64.tar.gz"
-      sha256 "255665275ba6c6ba33e7c42ebdd5a73d9a5def8ae2c27b0c0f5837c6064eef35"
+      sha256 "60dd22ed40a03d69eac6f88b2d7fcc1dfa5de7dab2854072aa5bab13a4064235"
     end
     on_arm do
       url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Darwin_arm64.tar.gz"
-      sha256 "3ad0d062fec7f17a7be1648ef028397d3be98223130bc39fceacfcc381f3dedd"
+      sha256 "db317541e52f7e76a5b57b8688e3444cf3d9fd0ba334d533942bd69f669dcbab"
     end
   end
 
@@ -22,13 +22,13 @@ class Cloudslash < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Linux_x86_64.tar.gz"
-        sha256 "af3164bc657d50ba9214bed0453cbde0f29ca74e32822cc6116c88b3e07cea1e"
+        sha256 "28c7188a4d9a7f86c3f9cd5c5210d93510bf2ceb1688016cbf3210d6dd102483"
       end
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/wearedevilabs/CloudSlash-Core/releases/download/v2.3.12/cloudslash_Linux_arm64.tar.gz"
-        sha256 "9962682acae3e057b6541f05682b5b36a2e8c7ae9500fa5bcb19ee6ec0b72502"
+        sha256 "5de3c2a7d2ddf98a63aa20cad4ba069637d65b9d033b6d5dfe2ccedee203d99e"
       end
     end
   end
